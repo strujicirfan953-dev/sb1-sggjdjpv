@@ -1,0 +1,8 @@
+Import os
+print(os.getenv("MY_SECRET"))
+POST /api/prompts/generate
+GET /api/prompts
+POST /api/prompts/save
+POST /api/prompts/test 
+PUT /api/prompts/:id/rate
+Kako ove api sastaviti da djeluju sa ovim 1 gore i da bidu kao jedan
